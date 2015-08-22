@@ -36,9 +36,9 @@
          cafile = 'ca.crt'
          )
     ```
-    As you may see, there are two sections of configuration: `SERVER` `CLIENT`. From now on, we shall use `SEC['fld']` to denote field `fld` in section `SEC`. For example, `SERVER['run']` denotes field `run` in section `SERVER`, which is, line 2. 
+    As you may see, there are two sections of configuration: `SERVER` `CLIENT`.
 
-    Section `SERVER`:
+    ### Section `SERVER`:
 
     This section, except field `run`, will be ignored by client code.
 
