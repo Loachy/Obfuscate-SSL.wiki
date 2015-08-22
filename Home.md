@@ -43,6 +43,9 @@
     * `run = True` for server configuration, `run = False` for client configuration.
 
     * `listen = (host, port)`
-        Use `443` for `port` for better obfuscation. This could, however, require root privilege. Use a number greater then `443` if you could-not/would-not grant root privilege. Using `'0.0.0.0'` for host usually suffice for ordinary use.
 
-    * 
+        Specifies what internet address the server should use to communicate with clients. Use `443` for `port` for better obfuscation. This may, however, require root privilege. Use a number greater then `443` if you could-not/would-not grant root privilege. `'0.0.0.0'` for host usually suffice for ordinary use.
+
+    * `connect = (host, port)`
+
+        Specifies what internet address the server should redirect clients' traffic to. To illustrate, lets take an example. Suppose your server is hosting a website but it is blocked by firewall, you can set `connect = ('127.0.0.1', 80)` to unblock your website (`'127.0.0.1'` is the IP address of your server, with respect to your server itself, and `80` is the port where HTTP is served). Generally speaking, if some service is provided at `(host, port)` and is accessible for your server, you can make it accessible at your client, by setting `connect` to that `(host, port)`.
