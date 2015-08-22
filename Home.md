@@ -92,4 +92,4 @@
 
 * cd to the directory containing all files
 
-* `python3 main.py`
+* type `python3 main.py` hit `Enter`
