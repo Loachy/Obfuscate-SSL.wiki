@@ -60,7 +60,7 @@
 
         Path to certificate file. No need to modify if you generate certificate using `make_key.sh`.
 
-    Section `Client`:
+    ### Section `Client`:
 
     This section, except field `run`, will be ignored by server code.
 
@@ -85,3 +85,5 @@
     * `cafile = 'ca.crt'`
 
         Path to certificate file. No need to modify if you generate certificate using `make_key.sh`.
+
+    **Note: `config.py` is different on server and client**
