@@ -16,14 +16,14 @@
 
 * Edit config.py
 
-    config.py may look like the following:
+    config.py may look something like:
 
     ```
     SERVER = dict(
          run = False,
          listen = ('0.0.0.0', 443),
          connect = ('127.0.0.1', 22),
-         password = b"I'm a happy little tcp forwarder",
+         password = b'this is a example password',
          certfile = 'cert.pem'
          )
 
@@ -31,8 +31,9 @@
          run = True,
          listen = ('127.0.0.1', 22),
          connect = ('1.2.3.4', 443),
-         password = b"I'm a happy little tcp forwarder",
+         password = b'this is a example password',
          hostname = 'server',
          cafile = 'ca.crt'
          )
     ```
+    As you may see, there are two sections of configuration: `SERVER` `CLIENT`
