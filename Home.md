@@ -87,3 +87,9 @@
         Path to certificate file. No need to modify if you generate certificate using `make_key.sh`.
 
     **Note: `config.py` is different on server and client**
+
+# Run
+
+* cd to the directory containing all files
+
+* `python3 main.py`
