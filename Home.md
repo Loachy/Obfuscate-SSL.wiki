@@ -1,6 +1,6 @@
 # Prerequisite
 
-* python 3.4+ on Unix-based system
+* python 3.4+ on Unix-like system
 * openssl (optional, required to generate certificate and key)
 
 # Install
@@ -36,4 +36,4 @@
          cafile = 'ca.crt'
          )
     ```
-    As you may see, there are two sections of configuration: `SERVER` `CLIENT`
+    As you may see, there are two sections of configuration: `SERVER` `CLIENT`. For now on, we will use `SEC['fld']` to denote field `fld` in section `SEC`. For example, `SERVER['run']` denotes field `run` in section `SERVER`, which is, line 2.
